@@ -1,4 +1,77 @@
 ## Motivation
 Although there are similar tools already in existence, they are extremely limited in scope. The idea was to create a realistic sweatbox simulator that could account for performance data, atmospheric conditions, routes and procedures, etc. The program should be able to handle ANY command that would be given over the network and the aircraft should respond in a realistic manner.
 
-[Feature List](about/features)
+## Features (Implemented and Desired)
+- Aircraft Performance Simulation
+  - True Heading & True Track (Implemented)
+  - Realistic Radius of Turns (Implemented)
+    - Maximum of 3 degrees per second or 25 degrees of bank
+  - Simple V/S Climb/Descent (Implemented; To Be Replaced)
+  - Simple Accel/Decel (Implemented; To Be Replaced)
+  - Climb/Descent Performance
+  - Per Aircraft Performance
+  - Speed Brakes
+  - Flaps
+  - Landing Gear  
+- Aircraft Instructions
+  - Terminal Radar / Enroute
+    - Heading Hold (Implemented)
+    - Track Hold (Implemented)
+    - Intercept Course (Implemented)
+    - LNAV Route (Partially Implemented)
+      - CA: Course  -> Altitude (Implemented)
+      - CF: Course  -> Fix      (Implemented)
+      - DF: Direct  -> Fix      (Implemented)
+      - FA: Fix     -> Altitude (Implemented)
+      - FM: Fix     -> Manual   (Implemented)
+      - HA: Hold    -> Altitude
+      - HF: Hold    -> Fix
+      - HM: Hold    -> Manual   (Implemented)
+      - IF: Initial -> Fix
+      - TF: Track   -> Fix      (Implemented)
+      - RF: Radius  -> Fix
+      - VA: Heading -> Altitude
+      - VI: Heading -> Intcpt
+      - VD: Heading -> DME
+      - VM: Heading -> Manual
+    - Holding Pattern (Implemented)
+    - ILS Approach (Implemented; To Be Replaced with Cleared For Approach)
+    - Intercept Final Approach Course
+    - Cleared For Approach
+	- VNAV Route
+	- V/S Hold (Implemented)
+	- FPA Hold (Implemented)
+	- G/P, G/S Hold (Implemented)
+	- ALT Hold (Implemented)
+  - Cab (Tower/Ground)
+    - Coming Soon
+- Scenario
+  - Read ES Scenario Files (Implemented; To Be Replaced)
+  - Read Scenario Files
+    - Generate Random Aircraft
+	- Generate Explicit Aircraft (Implemented)
+	- Delayed Aircraft (Implemented)
+- Commands
+  - Pause/Unpause (Implemented)
+  - Delete (Implemented)
+  - Turn Left Heading (Implemented)
+  - Turn Right Heading (Implemented)
+  - Turn Left By (Implemented)
+  - Turn Right By (Implemented)
+  - Fly Heading (Implemented)
+  - Fly Present Heading (Implemented)
+  - Depart WP On Heading (Implemented)
+  - Proceed Direct (Implemented)
+  - Hold (Implemented, Published + Unpublished)
+  - Intercept + Track Course (Implemented)
+  - Intercept Final Approach (Implemented)
+  - At Altitude Do
+  - At Waypoint Do
+  - Speed + Open Climb/Descent
+  - Open Climb/Descent + Speed
+  - Speed (Implemented)
+  - Open Climb/Descent (Implemented)
+  - Managed Climb/Descent
+  - Managed Climb/Descent Except
+  - Cleared ILS (Implemented; To Be Replaced)
+  - Cleared For Approach
